@@ -1,0 +1,29 @@
+[
+ {
+  "airline": "IndiGo",
+  "capacity": 180,
+  "docstatus": 0,
+  "doctype": "Airplane",
+  "modified": "2026-02-02 12:28:40.909480",
+  "name": "IndiGo000001",
+  "section_break_4vt9": "Airbus A320"
+ },
+ {
+  "airline": "AirAsia",
+  "capacity": 186,
+  "docstatus": 0,
+  "doctype": "Airplane",
+  "modified": "2026-02-02 12:29:13.509319",
+  "name": "AirAsia000001",
+  "section_break_4vt9": "Airbus A320neo"
+ },
+ {
+  "airline": "Vistara",
+  "capacity": 256,
+  "docstatus": 0,
+  "doctype": "Airplane",
+  "modified": "2026-02-02 12:33:44.352173",
+  "name": "Vistara000001",
+  "section_break_4vt9": "Boeing 787 Dreamliner"
+ }
+]

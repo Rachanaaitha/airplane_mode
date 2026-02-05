@@ -1,0 +1,29 @@
+[
+ {
+  "customer_care_number": "+91-124-6173838",
+  "docstatus": 0,
+  "doctype": "Airline",
+  "headquarters": "Gurugram, India",
+  "modified": "2026-02-02 10:45:45.052511",
+  "name": "IndiGo",
+  "section_break_uwp9": 2006
+ },
+ {
+  "customer_care_number": "+60-3-2171-9333",
+  "docstatus": 0,
+  "doctype": "Airline",
+  "headquarters": "Kuala Lumpur, Malaysia",
+  "modified": "2026-02-02 10:46:30.439491",
+  "name": "AirAsia",
+  "section_break_uwp9": 1993
+ },
+ {
+  "customer_care_number": "+91-928-922-8888",
+  "docstatus": 0,
+  "doctype": "Airline",
+  "headquarters": "Gurugram, India",
+  "modified": "2026-02-02 10:47:07.723588",
+  "name": "Vistara",
+  "section_break_uwp9": 2013
+ }
+]
