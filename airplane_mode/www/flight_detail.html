@@ -1,0 +1,52 @@
+{% extends "templates/web.html" %}
+{% block page_content %}
+
+<h1 style="
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 30px;
+">
+    {{ flight.name }}
+</h1>
+
+<h2 style="
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 18px;
+">
+    Flight Details
+</h2>
+
+<ul style="
+    list-style-type: disc;
+    padding-left: 20px;
+    color: #4b5563;
+    line-height: 28px;
+    font-size: 15px;
+">
+
+    <li>Airline: {{ flight.airplane }}</li>
+
+    <li>
+        {{ flight.source_airport_code }}
+        →
+        {{ flight.destination_airport_code }}
+    </li>
+
+    <li>
+        {{ flight.date_of_departure }}
+        |
+        {{ flight.time_of_departure }}
+    </li>
+
+    <li>Duration: {{ duration_formatted }}</li>
+
+</ul>
+
+<a href="/book_flight/new?flight={{ flight.name }}"
+   class="btn btn-primary"
+   style="margin-top: 20px;">
+    Book Flight
+</a>
+
+{% endblock %}

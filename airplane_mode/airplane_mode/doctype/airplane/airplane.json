@@ -38,8 +38,13 @@
   }
  ],
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2026-02-10 22:03:32.479821",
+ "links": [
+  {
+   "link_doctype": "Airplane Ticket",
+   "link_fieldname": "flight"
+  }
+ ],
+ "modified": "2026-02-13 09:58:33.055543",
  "modified_by": "Administrator",
  "module": "Airplane Mode",
  "name": "Airplane",

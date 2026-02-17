@@ -10,7 +10,8 @@
  "field_order": [
   "founding_year",
   "customer_care_number",
-  "headquarters"
+  "headquarters",
+  "website"
  ],
  "fields": [
   {
@@ -32,6 +33,12 @@
    "in_list_view": 1,
    "label": "Headquarters",
    "reqd": 1
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website",
+   "options": "URL"
   }
  ],
  "index_web_pages_for_search": 1,
@@ -42,7 +49,7 @@
    "link_fieldname": "airline"
   }
  ],
- "modified": "2026-02-10 23:04:10.877513",
+ "modified": "2026-02-17 10:26:53.408470",
  "modified_by": "Administrator",
  "module": "Airplane Mode",
  "name": "Airline",
